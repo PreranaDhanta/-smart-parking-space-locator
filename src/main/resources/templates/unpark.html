@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Unpark Vehicle - Smart Parking</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <h1>🔓 Unpark Your Vehicle</h1>
+        <p class="page-description">Ready to hit the road? Simply enter your vehicle number below and we'll process your exit smoothly!</p>
+
+        <div class="form-card">
+            <h2>Vehicle Exit Details</h2>
+            <form th:action="@{/unpark}" method="post">
+                <div class="form-group">
+                    <label for="vehicleNumber">🚙 Vehicle Number:</label>
+                    <input type="text" id="vehicleNumber" name="vehicleNumber" placeholder="e.g., ABC-1234" required>
+                </div>
+
+                <button type="submit" class="submit-btn">🚪 Process Exit</button>
+            </form>
+        </div>
+
+        <div class="back-link">
+            <a href="/" class="back-btn">🏠 Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>
