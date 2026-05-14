@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Parking Status - Smart Parking</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Parking Status Overview</h1>
+        <p class="page-description">Get a complete view of all parking spots and their current availability status.</p>
+
+        <div class="status-summary">
+            <div class="summary-card">
+                <h3>📈 Total Spots</h3>
+                <span class="summary-number" th:text="${#lists.size(allSpots)}">0</span>
+            </div>
+            <div class="summary-card">
+                <h3>🟢 Available</h3>
+                <span class="summary-number available" th:text="${#lists.size(allSpots.?[status.name() == 'AVAILABLE'])}">0</span>
+            </div>
+            <div class="summary-card">
+                <h3>🔴 Occupied</h3>
+                <span class="summary-number occupied" th:text="${#lists.size(allSpots.?[status.name() == 'OCCUPIED'])}">0</span>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <h2>Detailed Status</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>🏷️ Spot Number</th>
+                        <th>🚗 Type</th>
+                        <th>📍 Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr th:each="spot : ${allSpots}" th:class="${spot.status.name() == 'AVAILABLE'} ? 'available-row' : 'occupied-row'">
+                        <td th:text="${spot.spotNumber}"></td>
+                        <td th:text="${spot.type}"></td>
+                        <td>
+                            <span th:if="${spot.status.name() == 'AVAILABLE'}" class="status-badge available">🟢 Available</span>
+                            <span th:if="${spot.status.name() == 'OCCUPIED'}" class="status-badge occupied">🔴 Occupied</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="back-link">
+            <a href="/" class="back-btn">🏠 Back to Home</a>
+        </div>
+    </div>
+    <div class="background">
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+</div>
+</body>
+</html>

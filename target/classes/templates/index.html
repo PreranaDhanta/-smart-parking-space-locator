@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Smart Parking Space Locator</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">
+   <span>Welcome</span>
+   <span>to</span>
+   <span>Smart</span>
+   <span>Parking</span>
+   <span>Space</span>
+   <span>Locator</span>
+</h1>
+        <p class="hero-text">Experience hassle-free parking with our intelligent space management system. Find your perfect spot in seconds!</p>
+
+        <h2>🚗 Available Parking Spots</h2>
+        <div class="spots-grid" th:if="${availableSpots != null and !availableSpots.isEmpty()}">
+            <div class="spot-card" th:each="spot : ${availableSpots}">
+                <div class="spot-icon">
+                    <img th:src="@{/images/car-icon.png}" alt="Car" th:if="${spot.type == 'CAR'}">
+                    <img th:src="@{/images/bike-icon.png}" alt="Bike" th:if="${spot.type == 'BIKE'}">
+                </div>
+                <h3>Spot <span th:text="${spot.spotNumber}"></span></h3>
+                <p class="spot-type" th:text="${spot.type}">Vehicle Type</p>
+                <span class="available-badge">Available Now!</span>
+            </div>
+        </div>
+        <div class="no-spots" th:if="${availableSpots == null or availableSpots.isEmpty()}">
+            <h3>🎉 All Spots Occupied</h3>
+            <p>Don't worry! Our smart system continuously monitors availability. Check back soon for the next available spot.</p>
+        </div>
+
+        <div class="actions">
+            <a href="/park" class="action-btn park-btn">
+                <span class="btn-icon">🚗</span>
+                Park Your Vehicle
+            </a>
+            <a href="/unpark" class="action-btn unpark-btn">
+                <span class="btn-icon">🔓</span>
+                Unpark Vehicle
+            </a>
+            <a href="/status" class="action-btn status-btn">
+                <span class="btn-icon">📊</span>
+                View Parking Status
+            </a>
+        </div>
+
+        <div th:if="${message}" class="message">
+            <p th:text="${message}"></p>
+        </div>
+        <div th:if="${error}" class="error">
+            <p th:text="${error}"></p>
+        </div>
+    </div>
+    <div class="background">
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+   <span></span>
+</div>
+</body>
+</html>

@@ -1,4 +1,215 @@
 /* Basic styling for Smart Parking Space Locator */
+@keyframes move {
+    100% {
+        transform: translate3d(0, 0, 1px) rotate(360deg);
+    }
+}
+
+.background {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    background: #3E1E68;
+    overflow: hidden;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.background span {
+    width: 20vmin;
+    height: 20vmin;
+    border-radius: 20vmin;
+    backface-visibility: hidden;
+    position: absolute;
+    animation: move;
+    animation-duration: 45;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+
+.background span:nth-child(0) {
+    color: #E45A84;
+    top: 38%;
+    left: 91%;
+    animation-duration: 21s;
+    animation-delay: -7s;
+    transform-origin: 0vw -24vh;
+    box-shadow: 40vmin 0 5.127356341196631vmin currentColor;
+}
+.background span:nth-child(1) {
+    color: #3c4552;
+    top: 50%;
+    left: 29%;
+    animation-duration: 17s;
+    animation-delay: -31s;
+    transform-origin: -21vw -15vh;
+    box-shadow: -40vmin 0 5.137980710858215vmin currentColor;
+}
+.background span:nth-child(2) {
+    color: #7c6227;
+    top: 100%;
+    left: 78%;
+    animation-duration: 15s;
+    animation-delay: -36s;
+    transform-origin: -20vw -16vh;
+    box-shadow: -40vmin 0 5.309252637598976vmin currentColor;
+}
+.background span:nth-child(3) {
+    color: #583C87;
+    top: 66%;
+    left: 89%;
+    animation-duration: 11s;
+    animation-delay: -49s;
+    transform-origin: 5vw -14vh;
+    box-shadow: 40vmin 0 5.144662563856471vmin currentColor;
+}
+.background span:nth-child(4) {
+    color: #7c6227;
+    top: 7%;
+    left: 26%;
+    animation-duration: 42s;
+    animation-delay: -38s;
+    transform-origin: -24vw 2vh;
+    box-shadow: -40vmin 0 5.217920461176296vmin currentColor;
+}
+.background span:nth-child(5) {
+    color: #583C87;
+    top: 33%;
+    left: 59%;
+    animation-duration: 20s;
+    animation-delay: -29s;
+    transform-origin: 16vw -22vh;
+    box-shadow: -40vmin 0 5.5369040708102855vmin currentColor;
+}
+.background span:nth-child(6) {
+    color: #7c6227;
+    top: 70%;
+    left: 32%;
+    animation-duration: 42s;
+    animation-delay: -13s;
+    transform-origin: 1vw 6vh;
+    box-shadow: -40vmin 0 5.183451424077043vmin currentColor;
+}
+.background span:nth-child(7) {
+    color: #583C87;
+    top: 4%;
+    left: 32%;
+    animation-duration: 42s;
+    animation-delay: -2s;
+    transform-origin: -2vw 6vh;
+    box-shadow: 40vmin 0 5.667883182372912vmin currentColor;
+}
+.background span:nth-child(8) {
+    color: #E45A84;
+    top: 94%;
+    left: 14%;
+    animation-duration: 40s;
+    animation-delay: -3s;
+    transform-origin: 25vw 15vh;
+    box-shadow: -40vmin 0 5.911652301230445vmin currentColor;
+}
+.background span:nth-child(9) {
+    color: #aa3315;
+    top: 88%;
+    left: 53%;
+    animation-duration: 46s;
+    animation-delay: -34s;
+    transform-origin: -14vw 25vh;
+    box-shadow: -40vmin 0 5.0093531347883555vmin currentColor;
+}
+.background span:nth-child(10) {
+    color: #3c4552;
+    top: 51%;
+    left: 23%;
+    animation-duration: 49s;
+    animation-delay: -26s;
+    transform-origin: 10vw 16vh;
+    box-shadow: 40vmin 0 5.215355288945268vmin currentColor;
+}
+.background span:nth-child(11) {
+    color: #aa3315;
+    top: 53%;
+    left: 20%;
+    animation-duration: 44s;
+    animation-delay: -27s;
+    transform-origin: -16vw 1vh;
+    box-shadow: -40vmin 0 5.95343511947662vmin currentColor;
+}
+.background span:nth-child(12) {
+    color: #653c15;
+    top: 52%;
+    left: 28%;
+    animation-duration: 26s;
+    animation-delay: -27s;
+    transform-origin: -6vw -22vh;
+    box-shadow: 40vmin 0 5.942568736859854vmin currentColor;
+}
+.background span:nth-child(13) {
+    color: #583C87;
+    top: 90%;
+    left: 52%;
+    animation-duration: 40s;
+    animation-delay: -4s;
+    transform-origin: 17vw 21vh;
+    box-shadow: 40vmin 0 5.2350552254444285vmin currentColor;
+}
+.background span:nth-child(14) {
+    color: #FFACAC;
+    top: 20%;
+    left: 51%;
+    animation-duration: 8s;
+    animation-delay: -48s;
+    transform-origin: 18vw -12vh;
+    box-shadow: -40vmin 0 5.003409075216988vmin currentColor;
+}
+.background span:nth-child(15) {
+    color: #FFACAC;
+    top: 89%;
+    left: 93%;
+    animation-duration: 23s;
+    animation-delay: -27s;
+    transform-origin: -1vw 19vh;
+    box-shadow: 40vmin 0 5.893799217826378vmin currentColor;
+}
+.background span:nth-child(16) {
+    color: #86b534;
+    top: 39%;
+    left: 75%;
+    animation-duration: 55s;
+    animation-delay: -41s;
+    transform-origin: 6vw 2vh;
+    box-shadow: 40vmin 0 5.1827257563770335vmin currentColor;
+}
+.background span:nth-child(17) {
+    color: #E45A84;
+    top: 78%;
+    left: 13%;
+    animation-duration: 27s;
+    animation-delay: -45s;
+    transform-origin: -5vw 20vh;
+    box-shadow: 40vmin 0 5.744279177498295vmin currentColor;
+}
+.background span:nth-child(18) {
+    color: #7c6227;
+    top: 84%;
+    left: 33%;
+    animation-duration: 46s;
+    animation-delay: -16s;
+    transform-origin: -13vw 4vh;
+    box-shadow: 40vmin 0 5.435831074401298vmin currentColor;
+}
+.background span:nth-child(19) {
+    color: #7c6227;
+    top: 35%;
+    left: 81%;
+    animation-duration: 40s;
+    animation-delay: -7s;
+    transform-origin: -18vw -3vh;
+    box-shadow: -40vmin 0 5.980002290402676vmin currentColor;
+}
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -12,10 +223,12 @@ body {
         url('/images/car-icon.png') no-repeat center center fixed;
     background-size: cover;
     background-attachment: fixed;
+    background-position: center center, center center, center center, center center, center center;
     color: #333;
     min-height: 100vh;
     position: relative;
     overflow-x: hidden;
+    animation: backgroundShift 20s ease-in-out infinite;
 }
 
 body::before {
@@ -28,9 +241,14 @@ body::before {
     background:
         radial-gradient(circle at 30% 40%, rgba(255, 255, 255, 0.1) 0%, transparent 30%),
         radial-gradient(circle at 70% 60%, rgba(255, 255, 255, 0.05) 0%, transparent 40%),
-        radial-gradient(circle at 50% 90%, rgba(255, 255, 255, 0.08) 0%, transparent 35%);
+        radial-gradient(circle at 50% 90%, rgba(255, 255, 255, 0.08) 0%, transparent 35%),
+        radial-gradient(circle at 18% 18%, rgba(255, 255, 255, 0.14) 0%, transparent 18%),
+        radial-gradient(circle at 82% 25%, rgba(255, 255, 255, 0.1) 0%, transparent 16%),
+        radial-gradient(circle at 25% 80%, rgba(255, 255, 255, 0.12) 0%, transparent 20%);
     pointer-events: none;
     z-index: -1;
+    animation: floatParking 24s ease-in-out infinite;
+    mix-blend-mode: screen;
 }
 
 body::after {
@@ -56,6 +274,14 @@ body::after {
     100% { opacity: 0.3; }
 }
 
+@keyframes floatParking {
+    0% { transform: translateY(0) translateX(0); }
+    25% { transform: translateY(-10px) translateX(10px); }
+    50% { transform: translateY(-20px) translateX(-10px); }
+    75% { transform: translateY(-10px) translateX(10px); }
+    100% { transform: translateY(0) translateX(0); }
+}
+
 .container {
     max-width: 1000px;
     margin: 30px auto;
@@ -65,14 +291,79 @@ body::after {
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.18);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+    animation-delay: 0.2s;
+}
+.title{
+    text-align:center;
+    margin-top:40px;
 }
 
+/* Each Word Animation */
+.title span{
+    display:inline-block;
+    opacity:0;
+    transform:translateY(40px);
+    color:#2ecc71;
+    background: linear-gradient(45deg, #a2c523, #e7f131);
+    animation:showWord 0.8s ease forwards;
+}
+
+/* Delay for each word */
+.title span:nth-child(1){
+    animation-delay:0.3s;
+    color:#2ecc71;
+}
+
+.title span:nth-child(2){
+    animation-delay:0.6s;
+     color:#2ecc71;
+}
+
+.title span:nth-child(3){
+    animation-delay:0.9s;
+     color:#2ecc71;
+}
+
+.title span:nth-child(4){
+    animation-delay:1.2s;
+     color:#2ecc71;
+}
+
+.title span:nth-child(5){
+    animation-delay:1.5s;
+     color:#2ecc71;
+}
+
+.title span:nth-child(6){
+    animation-delay:1.8s;
+     color:#2ecc71;
+}
+
+/* Animation */
+@keyframes showWord{
+
+    from{
+        opacity:0;
+        transform:translateY(40px) scale(0.8);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
 .hero-text {
     text-align: center;
     font-size: 1.2em;
     color: #666;
     margin-bottom: 30px;
     font-style: italic;
+    opacity: 0;
+    animation: fadeInUp 0.9s ease forwards;
+    animation-delay: 0.35s;
 }
 
 .spots-grid {
@@ -90,6 +381,9 @@ body::after {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     border: 2px solid transparent;
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+    animation: popIn 0.8s ease both;
 }
 
 .spot-card:hover {
@@ -97,6 +391,12 @@ body::after {
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
     border-color: #3498db;
 }
+
+.spot-card:nth-child(1) { animation-delay: 0.25s; }
+.spot-card:nth-child(2) { animation-delay: 0.35s; }
+.spot-card:nth-child(3) { animation-delay: 0.45s; }
+.spot-card:nth-child(4) { animation-delay: 0.55s; }
+.spot-card:nth-child(5) { animation-delay: 0.65s; }
 
 .spot-icon {
     margin-bottom: 15px;
@@ -106,6 +406,7 @@ body::after {
     width: 60px;
     height: 60px;
     opacity: 0.8;
+    animation: floatIcon 6s ease-in-out infinite;
 }
 
 .spot-card h3 {
@@ -203,6 +504,7 @@ button:hover {
     color: white;
     text-decoration: none;
     border-radius: 4px;
+    animation: pulseBtn 4s ease-in-out infinite alternate;
 }
 
 .actions a:hover {
@@ -231,6 +533,8 @@ button:hover {
 .btn-icon {
     margin-right: 8px;
     font-size: 1.2em;
+    display: inline-block;
+    animation: bounceIcon 1.6s ease-in-out infinite;
 }
 
 .park-btn {
@@ -264,6 +568,9 @@ button:hover {
     border: 1px solid #c3e6cb;
     border-radius: 4px;
     margin-bottom: 20px;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+    animation-delay: 0.35s;
 }
 
 .error {
@@ -273,6 +580,9 @@ button:hover {
     border: 1px solid #f5c6cb;
     border-radius: 4px;
     margin-bottom: 20px;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+    animation-delay: 0.35s;
 }
 
 table {
@@ -314,6 +624,9 @@ a:hover {
     color: #666;
     margin-bottom: 30px;
     font-style: italic;
+    opacity: 0;
+    animation: fadeInUp 0.9s ease forwards;
+    animation-delay: 0.35s;
 }
 
 .form-card {
@@ -323,6 +636,10 @@ a:hover {
     margin: 30px 0;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     border: 1px solid rgba(0, 0, 0, 0.05);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease both;
+    animation-delay: 0.25s;
 }
 
 .form-card h2 {
@@ -372,6 +689,7 @@ a:hover {
     cursor: pointer;
     transition: all 0.3s ease;
     box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);
+    animation: floatButton 5s ease-in-out infinite alternate;
 }
 
 .submit-btn:hover {
@@ -395,6 +713,7 @@ a:hover {
     font-weight: 600;
     transition: all 0.3s ease;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    animation: floatButton 5.5s ease-in-out infinite alternate;
 }
 
 .back-btn:hover {
@@ -409,6 +728,10 @@ a:hover {
     justify-content: space-around;
     margin: 30px 0;
     gap: 20px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease both;
+    animation-delay: 0.3s;
 }
 
 .summary-card {
@@ -420,7 +743,14 @@ a:hover {
     flex: 1;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: popIn 0.7s ease both;
 }
+
+.summary-card:nth-child(1) { animation-delay: 0.3s; }
+.summary-card:nth-child(2) { animation-delay: 0.45s; }
+.summary-card:nth-child(3) { animation-delay: 0.6s; }
 
 .summary-card:hover {
     transform: translateY(-5px);
@@ -452,6 +782,10 @@ a:hover {
     padding: 30px;
     margin: 30px 0;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease both;
+    animation-delay: 0.35s;
 }
 
 .table-container h2 {
@@ -525,4 +859,76 @@ th {
 .status-badge.occupied {
     background: linear-gradient(45deg, #e74c3c, #c0392b);
     color: white;
+}
+
+@keyframes backgroundShift {
+    0% {
+        background-position: 50% 50%, 80% 20%, 40% 80%, center center, center center;
+    }
+    50% {
+        background-position: 45% 55%, 85% 15%, 35% 85%, center center, center center;
+    }
+    100% {
+        background-position: 50% 50%, 80% 20%, 40% 80%, center center, center center;
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes popIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes floatIcon {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes pulseBtn {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);
+    }
+    100% {
+        transform: scale(1.02);
+        box-shadow: 0 8px 24px rgba(46, 204, 113, 0.25);
+    }
+}
+
+@keyframes bounceIcon {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+@keyframes floatButton {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-4px);
+    }
 }
